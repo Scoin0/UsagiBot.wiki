@@ -128,3 +128,35 @@ The OAuth2 token for the bot. You can obtain a token by going [here](https://twi
 
 ### Twitch Channel Name (Required)
 This might be different if you're running the bot on another Twitch account. If you are, then switch this to your twitch account. 
+
+## Gosu Settings
+This program uses the Gosumemory as it's way to figure out which map the streamer is playing. You can get Gosumemory [here](https://github.com/l3lackShark/gosumemory).
+
+### Gosu_url_path (Default = http://127.0.0.1:24050)
+This is only required if you want to use gosumemory for the now playing twitch command. If you just want to use this bot for song requests you don't need to fill out this option.
+
+## Osu Settings
+You'll need a few things for the OsuAPI wrapper and Song Requests to work properly. An API key and a BanchoIRC key. To obtain the OsuAPI key you'll need to go [here](https://osu.ppy.sh/home/account/edit) and scroll down to the bottom of the page. There you'll see an option to create an New OAuth Application. Click that and you can create the new bot. Copy down the Client ID and the Secret. 
+
+For the BanchoIRC key, you'll need to go [here](https://osu.ppy.sh/p/irc). It's a bit hard and you might have to validate your account again. What I've found that works is loading up Osu then trying to validate your account. It should work from there. Copy down all values.
+
+### Osu_api_clientid (Required)
+The OAuth Client Id you created
+
+### Osu_api_key (Required)
+The OAuth secret you created
+
+### Bancho_username (Required)
+Your Osu username. If you have spaces in your name you **MUST** use underscores in the spots where the spaces are.
+
+### Bancho_password (Required)
+Your generated banchoirc password. This is going to be different from your normal osu! password.
+
+### Bancho_server (Default = irc.ppy.sh)
+This shouldn't change. It's the IRC server you'll be connecting to.
+
+### Bancho_port (Default = 6667)
+This shouldn't change. It's the default port for the IRC server.
+
+### Bancho_channel (Default = #osu)
+This shouldn't change. It's the default channel to join. 
