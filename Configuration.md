@@ -39,7 +39,7 @@ update = true
 
 # The Twitch bot IRC username and password (required)
 #
-# See https://help.twitch.tv/customer/portal/articles/1302780-twitch-irc for
+# See https://twitchapps.com/tmi/ for
 # help obtaining a Twitch IRC token
 #
 # Example: 
