@@ -2,109 +2,6 @@
 
 In order to generate the configuration file you'll need to run the program at least once. After it generates it will close out and you can edit the config.
 
-The default configuration will look like: 
-
-```
-############################################################
-# +------------------------------------------------------+ #
-# |                      Usagibot                        | #
-# |                 Configuration File                   | #
-# +------------------------------------------------------+ #
-############################################################
-
-# DO NOT TOUCH
-configVersion = 1
-
-############################################################
-# +------------------------------------------------------+ #
-# |                 Settings (Global)                    | #
-# +------------------------------------------------------+ #
-############################################################
-
-# The prefix for the Twitch bot
-# Default is !
-prefix = !
-
-# This program is capable to automatically update finding a new version.
-# If true, the program will search for new updates and automatically download them.
-# If false, the program will not search for new updates. 
-# Default is true
-update = true
-
-############################################################
-# +------------------------------------------------------+ #
-# |                  Twitch Settings                     | #
-# +------------------------------------------------------+ #
-############################################################
-
-# The Twitch bot IRC username and password (required)
-#
-# See https://twitchapps.com/tmi/ for
-# help obtaining a Twitch IRC token
-#
-# Example: 
-#   twitch_username = UsagiBot
-#   twitch_password = abc123
-twitch_username =
-twitch_password =
-
-# Twitch channel name (required)
-#
-# This might be different if you are running the bot on another Twitch account.
-# Change this to the channel you are streaming on.
-#
-# Example:
-#   twitch_channel = Scoin0
-twitch_channel = 
-
-############################################################
-# +------------------------------------------------------+ #
-# |                   GOsu Settings                      | #
-# +------------------------------------------------------+ #
-############################################################
-
-# GOsuMemory websocket path (required if you want the !np command to work)
-#
-# Inside the config.ini for GOsuMemory, copy the link from serverip and paste as the gosu_url_path.
-#
-# Example:
-#   gosu_url_path = http://127.0.0.1:24050
-#
-# Default is http://127.0.0.1:24050
-gosu_url_path = http://127.0.0.1:24050
-
-############################################################
-# +------------------------------------------------------+ #
-# |                    Osu Settings                      | #
-# +------------------------------------------------------+ #
-############################################################
-
-# Osu! API key (required)
-#
-# See https://osu.ppy.sh/home/account/edit and scroll down to obtain an osu! API key
-#
-# Example:
-#   osu_api_clientid = 12345
-#   osu_api_key = abc123
-osu_api_clientid = 
-osu_api_key = 
-
-# Bancho API key IRC username, password,  (required)
-#
-# See https://osu.ppy.sh/p/irc on how to get a Bancho IRC password
-#
-# Example:
-#   bancho_username = UsagiBot
-#   bancho_password = abc123
-#   bancho_server = irc.ppy.sh
-#   bancho_port = 6667
-bancho_username = 
-bancho_password = 
-bancho_server = irc.ppy.sh
-bancho_port = 6667
-bancho_channel = #osu
-```
-
 ## Config Version
 This section is for me, please don't touch it or you might break the configuration file.
 
@@ -160,3 +57,9 @@ This shouldn't change. It's the default port for the IRC server.
 
 ### Bancho_channel (Default = #osu)
 This shouldn't change. It's the default channel to join. 
+
+## Custom Messages
+By heading over to [the keyword wiki](https://github.com/Scoin0/UsagiBot/wiki/Configuration-Keywords) you can see a list of available keywords.
+### received_message (Default: `[RECEIVED] > <user_sent> [<ranked_status>] <artist> - <title> [<version>] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`
+### osu_message (Default: `[<user_sent>] > [https://osu.ppy.sh/beatmapsets/<beatmap_id> <artist> - <title> [<version>]] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`
+### np_message (Default: Here you go! <beatmap_url>)
