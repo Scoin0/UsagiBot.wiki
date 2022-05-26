@@ -65,4 +65,4 @@ By heading over to [the keyword wiki](https://github.com/Scoin0/UsagiBot/wiki/Co
 ### osu_message 
 (Default: `[<user_sent>] > [https://osu.ppy.sh/beatmapsets/<beatmap_id> <artist> - <title> [<version>]] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`
 ### np_message 
-`(Default: Here you go! <beatmap_url>)`
+(Default: `Here you go! <beatmap_url>)`
