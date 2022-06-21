@@ -2,6 +2,7 @@
 
 * `<music_note_emoji>` - 🎵
 * `<star_emoji>` - ⭐
+* `<red_exclamation> - ❗
 * `<ranked_status>` - The ranked status of a map. [Ranked, Graveyard, Loved, etc]
 * `<artist>` - The artist of the song
 * `<title>` - The title of the song
