@@ -61,8 +61,11 @@ This shouldn't change. It's the default channel to join.
 ## Custom Messages
 By heading over to [the keyword wiki](https://github.com/Scoin0/UsagiBot/wiki/Configuration-Keywords) you can see a list of available keywords.
 ### received_message 
-(Default: `[RECEIVED] > <user_sent> [<ranked_status>] <artist> - <title> [<version>] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`
+(Default: `[RECEIVED] > <user_sent> [<ranked_status>] <artist> - <title> [<version>] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`)
 ### osu_message 
-(Default: `[<user_sent>] > [https://osu.ppy.sh/beatmapsets/<beatmap_id> <artist> - <title> [<version>]] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`
+(Default: `[<user_sent>] > [https://osu.ppy.sh/beatmapsets/<beatmap_id> <artist> - <title> [<version>]] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`)
 ### np_message 
-(Default: `Here you go! <beatmap_url>)`
+(Default: `Here you go! <beatmap_url>`)
+
+### osu_star_limit_message
+(Default: `<red_exclamation> Sorry the star level exceeds the limit of <star_rating_limit>.`)
