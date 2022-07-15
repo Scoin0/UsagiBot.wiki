@@ -1,71 +1,87 @@
-# Configuration
-
-In order to generate the configuration file you'll need to run the program at least once. After it generates it will close out and you can edit the config.
+This section will teach you how to set up the configuration file. **To generate the file you'll need to run the program at least once.**
+Let's go through each option:
 
 ## Config Version
-This section is for me, please don't touch it or you might break the configuration file.
+**DO NOT TOUCH!** This section is for me, please don't touch it or you might break the configuration file.
 
-## Global Settings
+## General Settings
 These are settings that affect the entire bot rather than just bits and pieces.
 
-### Prefix (Default: prefix = !)
+`Prefix = !`
 This can be changed to anything you'd like. But each twitch command needs this prefix for the command to work. 
 
-### Update (Default: update = true)
-This program is capable to automatically update finding a new version. If true, the program will search for new updates and automatically download them. If false, the program will not search for new updates. 
+`Update = true`
+This program can automatically update. If you would like to use this feature please keep the value to true. Accepted values are: `true` or `false`.
 
 ## Twitch Settings
-These settings affect the twitch aspect of the bot. Mostly for the Now Playing command and song requests.
+These settings affect the twitch aspect of the bot. Anything labled as `required` are absolutely needed for the bot to run correctly.    
+You'll need a OAuth token, to obtain a twitch OAuth token please visit this [link](https://twitchapps.com/tmi/).
 
-### Twitch Username (Required)
-Your twitch username or a username of a twitch created bot.
+**(Required)**    
+Put your twitch username here.    
+`twitch_username = `
 
-### Twitch Password (Required)
-The OAuth2 token for the bot. You can obtain a token by going [here](https://twitchapps.com/tmi/).
+**(Required)**    
+Put your OAuth twitch token here.    
+`twitch_password = `
 
-### Twitch Channel Name (Required)
-This might be different if you're running the bot on another Twitch account. If you are, then switch this to your twitch account. 
+**(Required)**    
+Put your channel name here.    
+`twitch_channel = `
 
-## Gosu Settings
-This program uses the Gosumemory as it's way to figure out which map the streamer is playing. You can get Gosumemory [here](https://github.com/l3lackShark/gosumemory).
-
-### Gosu_url_path (Default = http://127.0.0.1:24050)
-This is only required if you want to use gosumemory for the now playing twitch command. If you just want to use this bot for song requests you don't need to fill out this option.
+## Gosumemory Settings
+This program uses Gosumemory as it's way to figure out which map the streamer is playing. You can get Gosumemory [here](https://github.com/l3lackShark/gosumemory).
+This is only required if you want to use gosumemory for the now playing twitch command. If you just want to use this bot for song requests you don't need to fill out this option.    
+`gosu_url_path = http://127.0.0.1:24050`
 
 ## Osu Settings
-You'll need a few things for the OsuAPI wrapper and Song Requests to work properly. An API key and a BanchoIRC key. To obtain the OsuAPI key you'll need to go [here](https://osu.ppy.sh/home/account/edit) and scroll down to the bottom of the page. There you'll see an option to create an New OAuth Application. Click that and you can create the new bot. Copy down the Client ID and the Secret. 
+You'll need a few things for the OsuAPI and Song Requests to work properly. An API key and a BanchoIRC key. To obtain the OsuAPI key you'll need to go [here](https://osu.ppy.sh/home/account/edit) and scroll down to the bottom of the page. There you'll see an option to create an **New OAuth Application**. Click that and you can create the new bot. Copy down the **Client ID** and the **Secret**. 
 
 For the BanchoIRC key, you'll need to go [here](https://osu.ppy.sh/p/irc). It's a bit hard and you might have to validate your account again. What I've found that works is loading up Osu then trying to validate your account. It should work from there. Copy down all values.
 
-### Osu_api_clientid (Required)
-The OAuth Client Id you created
+**(Required)**    
+The OAuth Client Id you created.    
+`osu_api_clientid = `
 
-### Osu_api_key (Required)
-The OAuth secret you created
+**(Required)**    
+The OAuth secret you created.    
+`osu_api_key = `
 
-### Bancho_username (Required)
-Your Osu username. If you have spaces in your name you **MUST** use underscores in the spots where the spaces are.
+**(Required)**    
+Your Osu username.    
+`osu_username = `
 
-### Bancho_password (Required)
-Your generated banchoirc password. This is going to be different from your normal osu! password.
+**(Required)**    
+Your Osu username. If you have spaces in your name you **MUST** use underscores in the spots where the spaces are.    
+`bancho_username = `
 
-### Bancho_server (Default = irc.ppy.sh)
-This shouldn't change. It's the IRC server you'll be connecting to.
+**(Required)**    
+Your generated banchoirc password. This is going to be different from your normal osu! password.    
+`bancho_password = `
 
-### Bancho_port (Default = 6667)
-This shouldn't change. It's the default port for the IRC server.
+This shouldn't change. It's the IRC server you'll be connecting to.    
+`bancho_server = irc.ppy.sh`
 
-### Bancho_channel (Default = #osu)
-This shouldn't change. It's the default channel to join. 
+This shouldn't change. It's the default port for the IRC server.    
+`bancho_port = 6667`
+
+This shouldn't change. It's the default channel to join.     
+`bancho_channel = #osu`
+
+Change this to any star level you're fine with. This can also be changed on Twitch by typing the command `!starlimit` and the number you want it changed to. For example, `!starlimit 10.0`.    
+`osu_star_limit = 6.0`
 
 ## Custom Messages
-By heading over to [the keyword wiki](https://github.com/Scoin0/UsagiBot/wiki/Configuration-Keywords) you can see a list of available keywords.
-### received_message 
-(Default: `[RECEIVED] > <user_sent> [<ranked_status>] <artist> - <title> [<version>] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`)
-### osu_message 
-(Default: `[<user_sent>] > [https://osu.ppy.sh/beatmapsets/<beatmap_id> <artist> - <title> [<version>]] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`)
-### np_message 
-(Default: `Here you go! <beatmap_url>`)
+You can customize the few messages sent between Osu! and Twitch. There's a few keywords you can use and to find them you can go to [the keyword wiki](https://github.com/Scoin0/UsagiBot/wiki/Configuration-Keywords).
 
-### osu_star_limit_message
-(Default: `<red_exclamation> Sorry the star level exceeds the limit of <star_rating_limit>.`)
+The message sent when someone sends a beatmap request to twitch chat.    
+`received_message = [RECEIVED] > <user_sent> [<ranked_status>] <artist> - <title> [<version>] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`
+
+The message sent to Osu! in your private message.    
+`osu_message = [<user_sent>] > [https://osu.ppy.sh/b/<beatmap_id> <artist> - <title> [<version>]] <music_note_emoji> <length> <star_emoji> <star_rating> BPM:<bpm> AR:<ar> OD:<od>`
+
+The message sent from the Now Playing command.     
+`np_message = Here you go! <beatmap_url>`
+
+The message sent when a requested beatmap is over the set star limit.    
+`osu_star_limit_message = <red_exclamation> Sorry the star level exceeds the limit of <star_rating_limit>.`
