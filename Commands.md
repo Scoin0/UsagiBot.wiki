@@ -1,7 +1,37 @@
 # Commands
+Here's a list of the available commands:
 
-* !help - Sends a link to this page
-* !np - Sends the currently playing map to the twitch chat.
-* !rq toggle - Turns on/off the requesting feature. (Default = on)
-* !stats - Sends the users osu stats.
-* !starlimit <number> or !sl <number> - Set the limit to how high of a star level someone can request. Also shows current star level if no number is supplied.
+### Help Command
+**Default Prefix:** !    
+**Name:** help    
+**Description:** Sends a link to this page    
+**Alias:** commands    
+**Usage:** help, help {command}
+
+### Now Playing Command
+**Default Prefix:** !    
+**Name:** nowplaying    
+**Description:** Sends the currently playing map to twitch chat.    
+**Alias:** np    
+**Usage:** np    
+
+### Request Toggle Command
+**Default Prefix:** !    
+**Name:** requesttoggle    
+**Description:** Turns on/off the requesting feature. (Default = on)    
+**Alias:** rq    
+**Usage:** rq, tq toggle, rq on, rq off    
+
+### Star Limit Command
+**Default Prefix:** !    
+**Name:** starlimit    
+**Description:** Set the star limit    
+**Alias:** sl    
+**Usage:** sl, sl {number}   
+
+### Stats Command
+**Default Prefix:** !    
+**Name:** stats    
+**Description:** Sends streamers osu stats    
+**Alias:** none    
+**Usage:** stats   
