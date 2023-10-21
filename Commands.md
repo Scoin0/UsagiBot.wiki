@@ -35,3 +35,17 @@ Here's a list of the available commands:
 **Description:** Sends streamers osu stats    
 **Alias:** none    
 **Usage:** stats   
+
+### Ban Command
+**Default Prefix:** !    
+**Name:** ban    
+**Description:** Restrict a user from using the bot    
+**Alias:** bu    
+**Usage:** ban {username}
+
+### Unban Command
+**Default Prefix:** !    
+**Name:** unban    
+**Description:** Allow a user to use the bot again if already banned    
+**Alias:** unbu    
+**Usage:** unban {username}
