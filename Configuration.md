@@ -36,7 +36,7 @@ Default options for each memory readers:
 gosumemory: http://127.0.0.1:24050    
 tosu: http://127.0.0.1:24050     
 rosu-memory: ws://127.0.0.1:9001/ws    
-StreamCompanion: http://localhost:20727/json    
+StreamCompanion: http://localhost:20727/json (You'll need to click the Enable Remote Access button in the Webserver settings)     
 `web_path = http://127.0.0.1:24050`
 
 ## Osu Settings
