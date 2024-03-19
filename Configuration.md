@@ -30,14 +30,19 @@ Put your channel name here.
 `twitch_channel = `
 
 ## Gosumemory Settings
-This program uses Gosumemory as it's way to figure out which map the streamer is playing. You can get Gosumemory [here](https://github.com/l3lackShark/gosumemory).
-This is only required if you want to use gosumemory for the now playing twitch command. If you just want to use this bot for song requests you don't need to fill out this option.    
-`gosu_url_path = http://127.0.0.1:24050`
+This program works with [gosumemory](https://github.com/l3lackShark/gosumemory), [rosu-memory](https://github.com/486c/rosu-memory),  [tosu](https://github.com/KotRikD/tosu) , [StreamCompanion](https://github.com/Piotrekol/StreamCompanion).    
+This is only required if you want to use any of the memory readers for the now playing twitch command. If you just want to use this bot for song requests you don't need to fill out this option.    
+Default options for each memory readers:     
+gosumemory: http://127.0.0.1:24050    
+tosu: http://127.0.0.1:24050     
+rosu-memory: ws://127.0.0.1:9001/ws    
+StreamCompanion: http://localhost:20727/json    
+`web_path = http://127.0.0.1:24050`
 
 ## Osu Settings
 You'll need a few things for the OsuAPI and Song Requests to work properly. An API key and a BanchoIRC key. To obtain the OsuAPI key you'll need to go [here](https://osu.ppy.sh/home/account/edit) and scroll down to the bottom of the page. There you'll see an option to create an **New OAuth Application**. Click that and you can create the new bot. Copy down the **Client ID** and the **Secret**. 
 
-For the BanchoIRC key, you'll need to go [here](https://osu.ppy.sh/p/irc). It's a bit hard and you might have to validate your account again. What I've found that works is loading up Osu then trying to validate your account. It should work from there. Copy down all values.
+For the BanchoIRC key, you'll need to go the same link above. Scroll down to the same place and you'll find *Legacy API*. Just create a name and a url. You'll get your key.
 
 **(Required)**    
 The OAuth Client Id you created.    
