@@ -47,5 +47,19 @@ Here's a list of the available commands:
 **Default Prefix:** !    
 **Name:** unban    
 **Description:** Allow a user to use the bot again if already banned    
-**Alias:** unbu    
+**Alias:** unbu, unbanuser    
 **Usage:** unban {username}
+
+### Add Command
+**Default Prefix:** !    
+**Name:** addcommand    
+**Description:** Adds a custom command with 1 output string. (Streamer Only)    
+**Alias:** add    
+**Usage:** addcommand <command name> <output>, add <command name> <output>
+
+### Remove Command
+**Default Prefix:** !    
+**Name:** removecommand    
+**Description:** Removes a custom command (Streamer Only)    
+**Alias:** remove, rm    
+**Usage:** removecommand <command name>, rm <command name> <output>
